@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Grid Item Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", serif;
+            font-size: 24px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-auto-rows: auto;
+            gap: 28px 30px;
+            padding: 10px 14px;
+        }
+
+        .container > * {
+            border: 2px solid #799900;
+            background: #fff;
+            box-sizing: border-box;
+        }
+
+        header {
+            grid-column: 1 / -1;
+            grid-row: 1;
+            height: 58px;
+            padding: 11px 15px;
+            font-size: 26px;
+        }
+
+        nav {
+            grid-column: 1 / 3;
+            grid-row: 2 / 4;
+            height: 354px;
+            padding: 15px 16px;
+        }
+
+        main {
+            grid-column: 3 / 11;
+            grid-row: 2 / 4;
+            height: 354px;
+            padding: 22px 14px;
+        }
+
+        main h1 {
+            margin: 32px 0 35px;
+            font-size: 49px;
+        }
+
+        main p {
+            margin: 0 0 26px;
+            line-height: 1.25;
+        }
+
+        .ads {
+            grid-column: 11 ;
+            grid-row: 2;
+            height: 162px;
+            padding: 15px;
+        }
+
+        .sidebar {
+            grid-column: 11 ;
+            grid-row: 3;
+            height: 162px;
+            padding: 15px;
+        }
+
+        footer {
+            grid-column: 1 ;
+            grid-row: 4;
+            height: 58px;
+            padding: 12px 15px;
+        }
+
+        nav a {
+            color: #0000ee;
+            display: block;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>Header/Company Logo</header>
+        <nav>
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+        </nav>
+        <main>
+            <h1>Content area</h1>
+            <p>Here we display the sections in source order for screens less than 576 pixels wide.</p>
+            <p>Then, we go to a two column layout for screens between 576 and 767 pixels wide.</p>
+            <p>Then, we go to a three column layout for screens over 767 pixels wide.</p>
+            <p>Resize the browser window to see the responsive effect.</p>
+        </main>
+        <div class="ads">Ads</div>
+        <div class="sidebar">Sidebar</div>
+        <footer>The footer</footer>
+    </div>
+</body>
+</html>
+
+

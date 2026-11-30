@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px 10px;
+    font-size: 20px;
+}
+
+.page {
+    display: grid;
+    grid-template-columns: 1fr 4.5fr 1fr;
+    grid-template-areas:
+        "header header header"
+        "nav main right"
+        "footer footer footer";
+    gap: 30px;
+}
+
+header,
+nav,
+main,
+aside,
+footer {
+    border: 1px solid green;
+    background: rgb(226, 167, 130);
+    padding: 15px;
+}
+
+header {
+    grid-area: header;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    grid-area: nav;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+main {
+    grid-area: main;
+    min-width: 0;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 40%);
+    align-items: center;
+    gap: 24px;
+}
+
+.hero img,
+.issue-list img,
+.why-us img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.hero img {
+    width: 100%;
+    height: 250px;
+}
+
+.issues,
+.why-us {
+    margin-top: 32px;
+}
+
+.issue-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.issue-list img {
+    width: 100%;
+    height: 200px;
+}
+
+.issue-list p {
+    margin: 8px 0 0;
+}
+
+.why-us img {
+    width: 250px;
+    height: 200px;
+}
+
+button {
+    min-height: 40px;
+    margin: 4px 4px 0 0;
+    padding: 6px 12px;
+    border: 1px solid green;
+    border-radius: 6px;
+    background: #ec7373;
+    font: inherit;
+    cursor: pointer;
+}
+
+.right-column {
+    grid-area: right;
+    align-self: start;
+    display: grid;
+    grid-auto-rows: 190px;
+    align-content: start;
+    gap: 30px;
+}
+
+footer {
+    grid-area: footer;
+}
+

@@ -1,0 +1,12 @@
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: #c2f321;
+    padding: 10px;
+    gap: 1px;
+}
+.container div{
+    background-color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 20px 0;
+}
