@@ -24,7 +24,7 @@ main,
 aside,
 footer {
     border: 1px solid green;
-    background: rgb(226, 167, 130);
+    background: rgb(253, 251, 250);
     padding: 15px;
 }
 
@@ -91,17 +91,6 @@ main {
 .why-us img {
     width: 250px;
     height: 200px;
-}
-
-button {
-    min-height: 40px;
-    margin: 4px 4px 0 0;
-    padding: 6px 12px;
-    border: 1px solid green;
-    border-radius: 6px;
-    background: #ec7373;
-    font: inherit;
-    cursor: pointer;
 }
 
 .right-column {

@@ -1,79 +1,140 @@
-<!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NagrikConnect</title>
-    <link rel="stylesheet" href="homepage.css">
-</head>
-<body>
-    <div class="page">
-        <header>
-            <h1>NagrikConnect</h1>
-        </header>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <title>Document</title>
+    </head>
 
-        <nav aria-label="Main navigation">
-            <a href="#home">Home</a>
-            <a href="#why-us">About</a>
-            <a href="#report-issue">Report an Issue</a>
-            <a href="#report-issue">Issue Detail</a>
-            <a href="#footer">Contact</a>
-        </nav>
+   <div class="m-3">
+   
+    <nav class="navbar navbar-expand-sm bg-light justify-content-center gap-5 fixed-top">
+       <a href="">Nagrik Connect</a>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="#report-issue">Report an Issue</a>
+        <a href="#issue-details">Issue Details</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    </div>
 
-        <main id="home">
-            <section class="hero">
-                <div>
-                    <h2>Together for a better community</h2>
+    <body>
+        <div class="container border rounded p-3 mb-4 mt-5">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <h1>Together for a better community</h1>
                     <p>Report local issue, track their progress, and help make our community a better place</p>
-                    <button type="button">Report an Issue</button>
-                    <button type="button">View Issue</button>
+                    <button class="btn btn-outline-primary btn-lg">Report an Issue</button>
+                    <button class="btn btn-outline-success">View Issues</button>
                 </div>
-                <img src="./images/imageone.png" alt="community image">
-            </section>
-
-            <section class="issues" id="report-issue">
-                <h2>Report an Issue</h2>
-                <div class="issue-list">
-                    <div>
-                        <img src="./images/imageone.png" alt="community image">
-                        <p>Drainage Problems</p>
-                    </div>
-                    <div>
-                        <img src="./images/imageone.png" alt="community image">
-                        <p>Road Problem</p>
-                    </div>
-                    <div>
-                        <img src="./images/imageone.png" alt="community image">
-                        <p>Poor Construction</p>
-                    </div>
-                    <div>
-                        <img src="./images/imageone.png" alt="community image">
-                        <p>Waste Problem</p>
-                    </div>
+                <div class="col-md-5 text-md-end">
+                    <img src="./images/imageone.png" class="img-thumbnail img-fluid" alt="Community" width="304" height="236">
                 </div>
-            </section>
-
-            <section class="why-us" id="why-us">
-                <h2>Why Us?</h2>
-                <p>To help residents easily report local problems such as potholes, garbage, damaged streetlights, and blocked drains.</p>
-                <hr>
-                <p>To provide a common platform where residents can share community problems.</p>
-                <hr>
-                <p>To allow residents to check whether reported issues are pending, in progress, or resolved.</p>
-                <hr>
-                <p>To make the status of reported problems visible and keep residents informed about progress.</p>
-                <hr>
-                <p>To encourage community participation and help create cleaner, safer, and better-managed neighborhoods.</p>
-                <img src="./images/imageone.png" alt="community image">
-            </section>
-        </main>
-
-        <div class="right-column">
-            <aside>Ads</aside>
-            <aside>Sidebar</aside>
+            </div>
         </div>
 
-        <footer id="footer">NagrikConnect</footer>
-    </div>
-</body>
+        <div class="container m-4 pt-5 border rounded p-3">
+            <h1>Why Us?</h1>
+            <table class="table">
+                <tbody>
+                    <tr>
+                        <th>
+                        To help residents easily report local problems such as potholes, garbage, damaged streetlights, and blocked drains.
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>
+                        To provide a common platform where residents can share community problems.
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>
+                        To allow residents to check whether reported issues are pending, in progress, or resolved.
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>
+                        To make the status of reported problems visible and keep residents informed about progress.
+                        </th>
+                    </tr>
+                    <tr>
+                        <th>
+                        To encourage community participation and help create cleaner, safer, and better-managed neighborhoods.
+                        </th>
+                    </tr>
+                </tbody>
+                </table>
+        </div>
+
+        <div class="container my-4 pt-5 border rounded p-3" id="report-issue">
+            <h1>Report an Issue</h1>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+                <div class="col">
+                <img src="https://drainblasters.co.za/wp-content/uploads/2024/07/Different-Types-of-Drainage-Systems.jpg.webp" alt="Drainage Systems"
+                class="img-thumbnail w-100" width="250" height="200">
+                <h3>Drainage Problem</h3>
+                </div>
+                <div class="col">
+                <img src="https://media.assettype.com/freepressjournal/2025-08-14/qssclo8d/Add-a-heading-2025-08-14T134416.384.jpg" alt="Road Problem"
+                class="img-thumbnail w-100" width="250" height="200">
+                <h3>Road Problem</h3>
+                </div>
+                <div class="col">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwYp4rmrjUi9baK1haIPZNU4quf9io_pYToxWVtBNQXg&s=10" alt="Poor Construction"
+                class="img-thumbnail w-100" width="250" height="150">
+                <h3>Poor Construction</h3>
+                </div>
+                <div class="col">
+                <img src="https://cdn.britannica.com/02/141102-050-82CB8A59/Bulldozers-landfill.jpg" alt="Waste Problem"
+                class="img-thumbnail w-100" width="250" height="200">
+                <h3>Waste Problem</h3>
+                </div>
+            </div>
+        </div>
+
+        <section class="container my-4 border rounded p-3" id="issue-details">
+            <h2>Issue Details</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="issue-type" class="form-label">Issue Type</label>
+                    <select id="issue-type" class="form-select" required>
+                        <option value="">Choose an issue type</option>
+                        <option>Drainage Problem</option>
+                        <option>Road Problem</option>
+                        <option>Poor Construction</option>
+                        <option>Waste Problem</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="issue-location" class="form-label">Location</label>
+                    <input type="text" id="issue-location" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="issue-description" class="form-label">Description</label>
+                    <textarea id="issue-description" class="form-control" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Details</button>
+            </form>
+        </section>
+
+        <section class="container my-4 border rounded p-3" id="contact">
+            <h2>Contact</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="contact-name" class="form-label">Name</label>
+                    <input type="text" id="contact-name" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="contact-email" class="form-label">Email</label>
+                    <input type="email" id="contact-email" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label for="contact-message" class="form-label">Message</label>
+                    <textarea id="contact-message" class="form-control" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+        </section>
+    </body>
 </html>
